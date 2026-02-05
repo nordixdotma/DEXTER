@@ -17,6 +17,8 @@ from tools.arp_scan import arp_scan_terminal
 
 load_dotenv()
 
+
+
 MIC_INDEX = None
 TRIGGER_WORD = "dexter"
 CONVERSATION_TIMEOUT = 30  # seconds of inactivity before exiting conversation mode
